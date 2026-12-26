@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaya Tilkut™ — Authentic Magadh Heritage Sweets | Gaya, Bihar</title>
+  <meta name="description" content="Order authentic hand-pounded Gaya Tilkut—Gur Tilkut, Shakkar Tilkut, Khoya Tilkut, Anarsa, and Royal Festive Gift Hampers crafted in Gaya, Bihar and shipped pan-India.">
+  <style>
+    :root {
+      --cream: #fffaf2;
+      --surface: #ffffff;
+      --maroon: #58111a;
+      --maroon-deep: #3b0a10;
+      --saffron: #c26a08;
+      --saffron-bright: #d97706;
+      --gold: #eab308;
+      --gold-soft: #fef3c7;
+      --ink: #271315;
+      --ink-muted: #6b4c4f;
+      --border: #ecd9c2;
+      --danger: #b91c1c;
+      --radius: 16px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    h1, h2, h3, .serif {
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--saffron);
+      outline-offset: 2px;
+    }
+
+    .container {
+      inline-size: min(1220px, calc(100% - 2rem));
+      margin-inline: auto;
+    }
+
+    /* Heritage Announcement Bar */
+    .festival-strip {
+      background: var(--maroon-deep);
+      color: #fde68a;
+      font-size: 0.84rem;
+      padding-block: 0.5rem;
+      text-align: center;
+      font-weight: 600;
+      border-block-end: 2px solid rgba(234, 179, 8, 0.35);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 40;
+      background: rgba(255, 250, 242, 0.95);
+      backdrop-filter: blur(10px);
+      border-block-end: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 0.85rem;
+    }
+    .brand {
+      text-decoration: none;
+      color: var(--maroon);
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
+    .crest {
+      inline-size: 2.6rem;
+      block-size: 2.6rem;
+      border-radius: 50%;
+      background: radial-gradient(circle, #7f1d1d, var(--maroon-deep));
+      border: 2px solid var(--gold);
+      color: #fde68a;
+      display: grid;
+      place-items: center;
+      font-family: Georgia, serif;
+      font-weight: 900;
+      font-size: 1.05rem;
+    }
+    .brand-name {
+      font-family: Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 900;
+      display: block;
+      line-height: 1.1;
+    }
+    .brand-tag {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--saffron);
+      font-weight: 700;
+    }
+
+    .nav-list {
+      display: flex;
+      gap: 1.25rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-list a {
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+    .nav-list a:hover { color: var(--saffron); }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .icon-pill {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 999px;
+      padding: 0.5rem 0.9rem;
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--maroon);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .icon-pill-cart {
+      background: var(--maroon);
+      color: #fde68a;
+      border-color: var(--maroon);
+    }
+
+    /* Royal Magadh Hero */
+    .hero {
+      background: radial-gradient(circle at 82% 24%, rgba(234, 179, 8, 0.22), transparent 45%),
+                  linear-gradient(135deg, var(--maroon-deep), var(--maroon));
+      color: #fffaf2;
+      padding-block: clamp(3rem, 6vw, 5rem);
+      border-block-end: 4px double var(--gold);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .heritage-pill {
+      display: inline-block;
+      background: rgba(234, 179, 8, 0.18);
+      border: 1px solid rgba(253, 230, 138, 0.45);
+      color: #fde68a;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-block-end: 1rem;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 1.35rem + 2.3vw, 3.3rem);
+      line-height: 1.16;
+      margin: 0 0 1rem;
+    }
+    .hero h1 span { color: #fcd34d; }
+    .hero p {
+      color: #f3e8d8;
+      font-size: 1.05rem;
+      margin: 0 0 1.65rem;
+      max-inline-size: 55ch;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.78rem 1.35rem;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 0.94rem;
+      text-decoration: none;
+      border: 0;
+      cursor: pointer;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #271315;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      border: 1px solid rgba(253, 230, 138, 0.4);
+    }
+
+    .hero-showcase {
+      background: rgba(255, 250, 242, 0.08);
+      border: 1.5px solid rgba(253, 230, 138, 0.35);
+      border-radius: 22px;
+      padding: 1.65rem;
+      text-align: center;
+    }
+    .mandala-plate {
+      aspect-ratio: 4 / 3;
+      border-radius: 16px;
+      background: radial-gradient(circle, #fef3c7 0%, #f59e0b 58%, #92400e 100%);
+      color: var(--maroon-deep);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      border: 3px solid #fde68a;
+      margin-block-end: 1rem;
+    }
+
+    /* Sections */
+    .section { padding-block: clamp(3rem, 5.5vw, 4.75rem); }
+    .section-white { background: var(--surface); }
+    .section-head {
+      text-align: center;
+      max-inline-size: 660px;
+      margin-inline: auto;
+      margin-block-end: 2.25rem;
+    }
+    .eyebrow {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 800;
+      color: var(--saffron);
+      display: block;
+      margin-block-end: 0.4rem;
+    }
+    .section-head h2 {
+      font-size: clamp(1.65rem, 1.25rem + 1.5vw, 2.35rem);
+      color: var(--maroon);
+      margin: 0 0 0.55rem;
+    }
+
+    /* Category Filter Bar */
+    .cat-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.55rem;
+      margin-block-end: 2rem;
+    }
+    .cat-pill {
+      padding: 0.55rem 1.05rem;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    .cat-pill[aria-pressed="true"] {
+      background: var(--maroon);
+      color: #fde68a;
+      border-color: var(--maroon);
+    }
+
+    /* Products Grid with Weight Variations */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.35rem;
+    }
+    .prod-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 6px 18px rgba(88, 17, 26, 0.05);
+    }
+    .prod-visual {
+      aspect-ratio: 16 / 10;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: #271315;
+    }
+    .badge-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .gi-tag {
+      background: var(--maroon);
+      color: #fde68a;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+    }
+    .wish-btn {
+      background: rgba(255,255,255,0.88);
+      border: 0;
+      border-radius: 50%;
+      inline-size: 2rem;
+      block-size: 2rem;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .prod-body { padding: 1.2rem; }
+    .prod-body h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.18rem;
+      color: var(--maroon);
+    }
+    .prod-desc {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      margin: 0 0 0.9rem;
+    }
+    .weight-group {
+      display: flex;
+      gap: 0.4rem;
+      margin-block-end: 0.95rem;
+    }
+    .w-btn {
+      flex: 1;
+      padding: 0.38rem;
+      border-radius: 8px;
+      border: 1.5px solid var(--border);
+      background: var(--cream);
+      font-weight: 700;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    .w-btn[aria-pressed="true"] {
+      border-color: var(--maroon);
+      background: var(--gold-soft);
+      color: var(--maroon);
+    }
+    .price-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .price-val {
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: var(--maroon);
+    }
+
+    /* Traditional Craftsmanship 4-Step Timeline */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 1.2rem;
+    }
+    .step-card {
+      background: var(--cream);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.4rem;
+    }
+    .step-num {
+      display: inline-grid;
+      place-items: center;
+      inline-size: 2.1rem;
+      block-size: 2.1rem;
+      border-radius: 50%;
+      background: var(--maroon);
+      color: #fde68a;
+      font-weight: 900;
+      font-size: 0.88rem;
+      margin-block-end: 0.65rem;
+    }
+
+    /* Bulk & Festive Gift Order Form */
+    .bulk-box {
+      background: linear-gradient(135deg, var(--maroon-deep), var(--maroon));
+      color: #fffaf2;
+      border-radius: 22px;
+      padding: clamp(1.5rem, 3.5vw, 2.75rem);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+    .bulk-form {
+      background: var(--surface);
+      color: var(--ink);
+      padding: 1.5rem;
+      border-radius: 16px;
+    }
+    .field { margin-block-end: 0.85rem; }
+    .field label { display: block; font-weight: 700; font-size: 0.86rem; margin-block-end: 0.25rem; }
+    .field input, .field select {
+      inline-size: 100%;
+      padding: 0.65rem 0.8rem;
+      border-radius: 9px;
+      border: 1.5px solid var(--border);
+      font: inherit;
+    }
+    .err { display: none; color: var(--danger); font-size: 0.8rem; font-weight: 600; margin-block-start: 0.25rem; }
+    :is(input, select):is(:user-invalid, .user-invalid-fallback) { border-color: var(--danger); background: #fef2f2; }
+    :is(input, select):is(:user-invalid, .user-invalid-fallback) + .err { display: block; }
+
+    /* Floating WhatsApp */
+    .wa-float {
+      position: fixed;
+      inset-block-end: 1.25rem;
+      inset-inline-end: 1.25rem;
+      z-index: 45;
+      background: #16a34a;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 800;
+      padding: 0.8rem 1.15rem;
+      border-radius: 999px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+    }
+
+    dialog {
+      border: 0;
+      border-radius: 18px;
+      padding: 0;
+      inline-size: min(500px, calc(100dvw - 1.5rem));
+      box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+    }
+    dialog::backdrop { background: rgba(39, 19, 21, 0.65); }
+
+    .site-footer {
+      background: var(--maroon-deep);
+      color: #e7d5c0;
+      padding-block: 2.5rem;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid, .bulk-box { grid-template-columns: 1fr; }
+      .nav-list { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="festival-strip">
+    ✨ Freshly Hand-Pounded in Ramna Road, Gaya (Bihar) • Pan-India Express Delivery • Free Shipping Above ₹999
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="crest" aria-hidden="true">GT</span>
+        <span>
+          <span class="brand-name">Gaya Tilkut™</span>
+          <span class="brand-tag">Magadh Royal Heritage • Est. Gaya</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#collection">Tilkut Collection</a></li>
+          <li><a href="#heritage">Making Process</a></li>
+          <li><a href="#bulk">Festival &amp; Bulk Orders</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-pill" id="wishTrigger">♡ Wishlist (<span id="wishCount">0</span>)</button>
+        <button type="button" class="icon-pill icon-pill-cart" id="cartTrigger">🛍 Cart (<span id="cartCount">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="heritage-pill">🏛 Authentic Magadh Cultural Delicacy • Gaya, Bihar</span>
+          <h1>The Crisp, Golden Taste of <span>Gaya’s Legendary Tilkut</span>—Delivered Fresh Across India.</h1>
+          <p>
+            Hand-pounded by fourth-generation Gaya karigars using roasted white sesame seeds, organic sugarcane jaggery (Gur), and pure Phalgu-belt craftsmanship. Zero preservatives, sealed crisp in heritage tins.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.8rem;">
+            <a href="#collection" class="btn btn-gold">Shop Fresh Tilkut Collection →</a>
+            <a href="#bulk" class="btn btn-ghost">🎁 Wedding &amp; Makar Sankranti Gift Boxes</a>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="mandala-plate">
+            <span style="font-size:2.6rem;" aria-hidden="true">🥮</span>
+            <strong class="serif" style="font-size:1.35rem;margin-block:0.35rem;">Royal Magadh Tilkut Tin</strong>
+            <span style="font-size:0.86rem;font-weight:700;">250g • 500g • 1kg Sealed Freshness Packs</span>
+          </div>
+          <div style="display:flex;justify-content:space-around;font-size:0.84rem;color:#fde68a;font-weight:700;">
+            <span>✓ 100% Pure Sesame</span>
+            <span>✓ Stone-Pounded Flakes</span>
+            <span>✓ 4.9★ (2,400+ Families)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E-Commerce Collection with Weight Variations -->
+    <section class="section" id="collection">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Fresh From Our Gaya Karigars</span>
+          <h2>Signature Tilkut &amp; Magadh Heritage Sweets</h2>
+          <p style="color:var(--ink-muted);margin:0;">Select your preferred pack weight (250g, 500g, or 1kg) and add straight to your festive basket.</p>
+        </div>
+
+        <div class="cat-bar" role="group" aria-label="Filter Sweet Categories">
+          <button type="button" class="cat-pill" data-cat="all" aria-pressed="true">All Specialties (6)</button>
+          <button type="button" class="cat-pill" data-cat="tilkut" aria-pressed="false">Traditional Tilkut</button>
+          <button type="button" class="cat-pill" data-cat="heritage" aria-pressed="false">Anarsa &amp; Lai</button>
+          <button type="button" class="cat-pill" data-cat="gifts" aria-pressed="false">Festive Gift Hampers</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Heritage & Making Process -->
+    <section class="section section-white" id="heritage">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">150+ Years of Gaya Tradition</span>
+          <h2>How Authentic Gaya Tilkut Earns Its Unmatched Crunch</h2>
+          <p style="color:var(--ink-muted);margin:0;">Why machine-made sweets can never replicate hand-pounded Magadh Tilkut.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3 style="margin:0 0 0.4rem;color:var(--maroon);">Sun-Cleaned White Til</h3>
+            <p style="margin:0;font-size:0.9rem;color:var(--ink-muted);">Selected winter-harvest sesame seeds are hulled and slow-roasted in iron kadhais until aromatic.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3 style="margin:0 0 0.4rem;color:var(--maroon);">Pure Cane Gur &amp; Shakkar</h3>
+            <p style="margin:0;font-size:0.9rem;color:var(--ink-muted);">Mineral-rich jaggery and crystal sugar are caramelized to exact thread consistency using Gaya’s sweet groundwater.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3 style="margin:0 0 0.4rem;color:var(--maroon);">Rhythmic Hand-Pounding</h3>
+            <p style="margin:0;font-size:0.9rem;color:var(--ink-muted);">Master artisans fold and pound warm til-jaggery dough creating paper-thin, melt-in-mouth flaky layers.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">4</span>
+            <h3 style="margin:0 0 0.4rem;color:var(--maroon);">Airtight Heritage Tin Seal</h3>
+            <p style="margin:0;font-size:0.9rem;color:var(--ink-muted);">Packed same-day in moisture-locked tins so it arrives in Mumbai, Delhi, or Bengaluru crisp as day one.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bulk & Festive Orders -->
+    <section class="section" id="bulk">
+      <div class="container">
+        <div class="bulk-box">
+          <div>
+            <span style="color:#fcd34d;font-weight:800;font-size:0.8rem;text-transform:uppercase;letter-spacing:0.08em;">Weddings • Corporate Gifting • Wholesale</span>
+            <h2 style="margin:0.4rem 0 0.8rem;font-size:clamp(1.5rem,1.2rem+1.4vw,2.2rem);">Planning Bulk Festival or Wedding Hampers?</h2>
+            <p style="color:#f3e8d8;margin:0 0 1rem;">Get custom brass-finish Magadh heritage boxes, personalized family/company greeting cards, and direct wholesale pricing from Gaya.</p>
+            <ul style="padding-inline-start:1.2rem;color:#fde68a;font-weight:600;font-size:0.92rem;">
+              <li>Custom 500g &amp; 1kg Royal Gift Tins</li>
+              <li>Pan-India multi-address courier dispatch</li>
+              <li>Dedicated WhatsApp coordinator for bulk orders</li>
+            </ul>
+          </div>
+
+          <form class="bulk-form" id="bulkOrderForm" novalidate>
+            <h3 style="margin:0 0 0.9rem;color:var(--maroon);">Request Instant Bulk Quote</h3>
+            <div class="field">
+              <label for="bulkName">Full Name / Company</label>
+              <input type="text" id="bulkName" required minlength="2" placeholder="e.g. Rajesh Sinha">
+              <div class="err">Please enter your name.</div>
+            </div>
+            <div class="field">
+              <label for="bulkPhone">WhatsApp / Phone Number</label>
+              <input type="tel" id="bulkPhone" required pattern="[0-9+\-\s]{10,15}" placeholder="+91 98765 43210">
+              <div class="err">Please enter a valid 10-digit phone or WhatsApp number.</div>
+            </div>
+            <div class="field">
+              <label for="bulkQty">Estimated Quantity</label>
+              <select id="bulkQty" required>
+                <option value="10 - 25 Gift Boxes">10 – 25 Gift Boxes</option>
+                <option value="25 - 100 Gift Boxes">25 – 100 Gift Boxes</option>
+                <option value="100+ Corporate / Wedding Order">100+ Corporate / Wedding Order</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-gold" style="inline-size:100%;">Get Wholesale Quote on WhatsApp →</button>
+            <div id="bulkSuccess" style="margin-block-start:0.75rem;font-size:0.88rem;color:#15803d;font-weight:700;" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="section section-white" id="faq">
+      <div class="container" style="max-inline-size:800px;">
+        <div class="section-head">
+          <span class="eyebrow">Customer Care</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div style="display:grid;gap:0.85rem;">
+          <div class="step-card">
+            <strong style="color:var(--maroon);">How long does Gaya Tilkut stay fresh and crunchy?</strong>
+            <p style="margin:0.35rem 0 0;font-size:0.9rem;color:var(--ink-muted);">Stored in our airtight tin in a cool, dry place, Gur and Shakkar Tilkut remain crisp for up to 60 days; Khoya Tilkut is best enjoyed within 15 days.</p>
+          </div>
+          <div class="step-card">
+            <strong style="color:var(--maroon);">Do you deliver across all states in India?</strong>
+            <p style="margin:0.35rem 0 0;font-size:0.9rem;color:var(--ink-muted);">Yes! Every batch is cushioned in crush-proof festive boxes and shipped via express air courier across Delhi NCR, Mumbai, Bengaluru, Kolkata, Patna, and 19,000+ pin codes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.5rem;align-items:center;">
+      <div>
+        <strong class="serif" style="color:#fde68a;font-size:1.15rem;">Gaya Tilkut™ Heritage Sweets</strong>
+        <div>Ramna Road, Gaya, Bihar 823001 • FSSAI Certified Artisan Kitchen</div>
+      </div>
+      <div>WooCommerce-Ready Architecture • UPI / Cards / COD / WhatsApp Ordering</div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/919000000000?text=Namaste%20Gaya%20Tilkut!%20I%20would%20like%20to%20place%20a%20fresh%20Tilkut%20order." target="_blank" rel="noopener">
+    💬 Order on WhatsApp
+  </a>
+
+  <!-- Shopping Cart Modal -->
+  <dialog id="cartModal" aria-labelledby="cartModalTitle">
+    <div style="padding:1.5rem;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-block-end:1rem;">
+        <h3 id="cartModalTitle" style="margin:0;color:var(--maroon);">Your Heritage Sweet Basket</h3>
+        <button type="button" id="closeCartBtn" style="background:none;border:0;font-size:1.3rem;cursor:pointer;">✕</button>
+      </div>
+      <div id="cartItemsList" style="display:grid;gap:0.65rem;margin-block-end:1rem;"></div>
+      <div style="display:flex;justify-content:space-between;font-weight:900;font-size:1.1rem;padding-block:0.75rem;border-block-start:1px solid var(--border);">
+        <span>Total Payable</span>
+        <span id="cartTotalVal">₹0</span>
+      </div>
+      <button type="button" id="checkoutBtn" class="btn btn-gold" style="inline-size:100%;">Proceed to Secure Checkout (UPI / Card)</button>
+      <div id="checkoutMsg" style="margin-block-start:0.75rem;font-size:0.88rem;color:#15803d;font-weight:700;" hidden></div>
+    </div>
+  </dialog>
+
+  <script>
+    const PRODUCTS = [
+      { id: 'gur', cat: 'tilkut', badge: 'GI Heritage Bestseller', icon: '🥮', bg: 'linear-gradient(135deg,#fde68a,#f59e0b)', name: 'Authentic Gur (Jaggery) Tilkut', desc: 'Hand-pounded roasted white sesame & organic sugarcane jaggery flakes.', base250: 160 },
+      { id: 'shakkar', cat: 'tilkut', badge: 'Classic Crisp', icon: '✨', bg: 'linear-gradient(135deg,#fef3c7,#fcd34d)', name: 'Traditional Shakkar (Sugar) Tilkut', desc: 'Snow-golden ultra-flaky sesame discs infused with cardamom aroma.', base250: 150 },
+      { id: 'khoya', cat: 'tilkut', badge: 'Royal Special', icon: '👑', bg: 'linear-gradient(135deg,#fed7aa,#fb923c)', name: 'Rich Mawa / Khoya Tilkut', desc: 'Stuffed with slow-simmered pure milk khoya and dry-fruit slivers.', base250: 220 },
+      { id: 'anarsa', cat: 'heritage', badge: 'Magadh Favorite', icon: '🍘', bg: 'linear-gradient(135deg,#fde68a,#eab308)', name: 'Gaya Khoya Anarsa (Desi Ghee)', desc: 'Crisp sesame-crusted fermented rice & rich mawa pastries fried in pure ghee.', base250: 190 },
+      { id: 'lai', cat: 'heritage', badge: 'Traditional', icon: '🌾', bg: 'linear-gradient(135deg,#fef08a,#ca8a04)', name: 'Barh & Gaya Ramdana Khoya Lai', desc: 'Soft, melt-in-mouth popped amaranth & cardamom mawa spheres.', base250: 175 },
+      { id: 'hamper', cat: 'gifts', badge: 'Festive Gift Tin', icon: '🎁', bg: 'linear-gradient(135deg,#fca5a5,#b91c1c)', name: 'Royal Magadh Heritage Gift Box', desc: 'Assorted Gur Tilkut, Khoya Tilkut & Anarsa in an embossed brass-gold keepsake box.', base250: 340 }
+    ];
+
+    const WEIGHT_MULT = { '250g': 1, '500g': 1.9, '1kg': 3.6 };
+    const selectedWeights = {};
+    const wishlist = new Set();
+    const cart = [];
+
+    const productsGrid = document.getElementById('productsGrid');
+
+    function getPrice(prod, w) {
+      return Math.round(prod.base250 * WEIGHT_MULT[w] / 5) * 5;
+    }
+
+    function renderProducts(filter = 'all') {
+      productsGrid.innerHTML = '';
+      PRODUCTS.filter((p) => filter === 'all' || p.cat === filter).forEach((p) => {
+        const w = selectedWeights[p.id] || '500g';
+        selectedWeights[p.id] = w;
+        const price = getPrice(p, w);
+        const wished = wishlist.has(p.id);
+
+        const card = document.createElement('article');
+        card.className = 'prod-card';
+        card.innerHTML = `
+          <div>
+            <div class="prod-visual" style="background:${p.bg};">
+              <div class="badge-row">
+                <span class="gi-tag">${p.badge}</span>
+                <button type="button" class="wish-btn" data-wish="${p.id}" aria-label="Toggle wishlist">${wished ? '❤️' : '🤍'}</button>
+              </div>
+              <div style="font-size:2.6rem;text-align:center;" aria-hidden="true">${p.icon}</div>
+            </div>
+            <div class="prod-body">
+              <h3>${p.name}</h3>
+              <p class="prod-desc">${p.desc}</p>
+              <div class="weight-group" role="group" aria-label="Select weight for ${p.name}">
+                ${['250g', '500g', '1kg'].map((opt) => `<button type="button" class="w-btn" data-prod="${p.id}" data-w="${opt}" aria-pressed="${opt === w}">${opt}</button>`).join('')}
+              </div>
+              <div class="price-row">
+                <div>
+                  <span class="price-val">₹${price}</span>
+                  <span style="font-size:0.76rem;color:var(--ink-muted);display:block;">Pack: ${w}</span>
+                </div>
+                <button type="button" class="btn btn-gold" style="padding:0.58rem 0.95rem;font-size:0.86rem;" data-add="${p.id}">+ Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        `;
+        productsGrid.appendChild(card);
+      });
+
+      productsGrid.querySelectorAll('.w-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedWeights[btn.dataset.prod] = btn.dataset.w;
+          const activeCat = document.querySelector('.cat-pill[aria-pressed="true"]').dataset.cat;
+          renderProducts(activeCat);
+        });
+      });
+
+      productsGrid.querySelectorAll('[data-wish]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.wish;
+          wishlist.has(id) ? wishlist.delete(id) : wishlist.add(id);
+          document.getElementById('wishCount').textContent = wishlist.size;
+          const activeCat = document.querySelector('.cat-pill[aria-pressed="true"]').dataset.cat;
+          renderProducts(activeCat);
+        });
+      });
+
+      productsGrid.querySelectorAll('[data-add]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const prod = PRODUCTS.find((x) => x.id === btn.dataset.add);
+          const w = selectedWeights[prod.id];
+          const price = getPrice(prod, w);
+          cart.push({ name: prod.name, weight: w, price });
+          document.getElementById('cartCount').textContent = cart.length;
+          btn.textContent = '✓ Added!';
+          setTimeout(() => { btn.textContent = '+ Add to Cart'; }, 900);
+        });
+      });
+    }
+
+    document.querySelectorAll('.cat-pill').forEach((pill) => {
+      pill.addEventListener('click', () => {
+        document.querySelectorAll('.cat-pill').forEach((x) => x.setAttribute('aria-pressed', String(x === pill)));
+        renderProducts(pill.dataset.cat);
+      });
+    });
+
+    // Cart Modal
+    const cartModal = document.getElementById('cartModal');
+    const renderCart = () => {
+      const list = document.getElementById('cartItemsList');
+      document.getElementById('checkoutMsg').hidden = true;
+      if (!cart.length) {
+        list.innerHTML = '<p style="color:var(--ink-muted);margin:0;">Your sweet basket is empty. Add fresh Gur or Khoya Tilkut above!</p>';
+        document.getElementById('cartTotalVal').textContent = '₹0';
+        return;
+      }
+      let total = 0;
+      list.innerHTML = cart.map((item, idx) => {
+        total += item.price;
+        return `<div style="display:flex;justify-content:space-between;align-items:center;background:var(--cream);padding:0.6rem 0.8rem;border-radius:8px;">
+          <div><strong style="font-size:0.9rem;">${item.name}</strong><div style="font-size:0.76rem;color:var(--ink-muted);">${item.weight} Heritage Pack</div></div>
+          <strong>₹${item.price}</strong>
+        </div>`;
+      }).join('');
+      document.getElementById('cartTotalVal').textContent = `₹${total}`;
+    };
+
+    document.getElementById('cartTrigger').addEventListener('click', () => { renderCart(); cartModal.showModal(); });
+    document.getElementById('wishTrigger').addEventListener('click', () => { renderCart(); cartModal.showModal(); });
+    document.getElementById('closeCartBtn').addEventListener('click', () => cartModal.close());
+    cartModal.addEventListener('click', (e) => { if (e.target === cartModal) cartModal.close(); });
+
+    document.getElementById('checkoutBtn').addEventListener('click', () => {
+      const msg = document.getElementById('checkoutMsg');
+      msg.hidden = false;
+      msg.textContent = cart.length
+        ? '✅ Demo Checkout Ready! In production WooCommerce, Razorpay UPI / Cards / COD & WhatsApp Order Confirmation trigger here.'
+        : 'Please add at least one sweet pack first.';
+    });
+
+    // Bulk Form Validation
+    const bulkForm = document.getElementById('bulkOrderForm');
+    bulkForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!bulkForm.checkValidity()) {
+        bulkForm.querySelectorAll('input').forEach((i) => { if (!i.validity.valid) i.classList.add('user-invalid-fallback'); });
+        bulkForm.querySelector(':invalid')?.focus();
+        return;
+      }
+      const out = document.getElementById('bulkSuccess');
+      out.hidden = false;
+      out.textContent = '✅ Bulk hamper request logged! Our Gaya dispatch desk will reply on WhatsApp within 15 minutes.';
+      bulkForm.reset();
+    });
+
+    renderProducts();
+  </script>
+</body>
+</html>
